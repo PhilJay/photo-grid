@@ -31,3 +31,7 @@ Published with GitHub Pages from `main` at https://philjay.github.io/photo-grid/
 The README graphics use drawn dummy pictures, no real photos. `docs/feature.html` renders the first one.
 
 See the [privacy notice](privacy.html) for what is stored where. Imprint: [philjay.cc/imprint](https://philjay.cc/imprint).
+
+## More from the author
+
+[Sightline, a screenshot and recording app for macOS](https://sightlinemac.com/) with built in image and video editors.
